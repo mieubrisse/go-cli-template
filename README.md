@@ -6,7 +6,7 @@
 > - **Git hooks enforcing quality gates** — formatting, vet, and tests run on every commit structurally, not by convention
 > - **Make automation** — build, check, test, run, and compile targets ready to go
 > - **Automatic version injection** — the binary reports its real version from git tags via ldflags
-> - **Claude skills for the dev lifecycle** — `/releasing` for semver tagging, `/brainstorm` before new features, `/technical-writer` for docs
+> - **Claude skills for the dev lifecycle** — `/releasing` for semver tagging, `/brainstorm` before new features
 >
 > To get started:
 > 1. Click **"Use this template"** on GitHub to create your repo
