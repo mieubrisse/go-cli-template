@@ -89,10 +89,6 @@ Invoke `/new-command` when adding a CLI command or subcommand. The skill scaffol
 
 Invoke `/brainstorm` before starting any new feature work. This ensures the design is explored and validated before code is written, preventing wasted effort on approaches that miss requirements or have better alternatives.
 
-### README changes
-
-Invoke `/technical-writer` when modifying the README. The skill produces documentation that is clear, well-structured, and consistent with the project's voice.
-
 ### Releasing
 
 Invoke `/releasing` to tag and publish a new version. The skill walks through pre-flight checks, changelog generation, semver version selection (with mandatory user confirmation), and release verification. Do not create version tags manually — the skill ensures all release steps are completed correctly.
