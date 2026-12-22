@@ -85,10 +85,6 @@ These are interactive skills that guide you through a multi-step workflow. Invok
 
 Invoke `/new-command` when adding a CLI command or subcommand. The skill scaffolds the command file, test file, and wires it into the parent following the directory-per-command convention.
 
-### New features
-
-Invoke `/brainstorm` before starting any new feature work. This ensures the design is explored and validated before code is written, preventing wasted effort on approaches that miss requirements or have better alternatives.
-
 ### Releasing
 
 Invoke `/releasing` to tag and publish a new version. The skill walks through pre-flight checks, changelog generation, semver version selection (with mandatory user confirmation), and release verification. Do not create version tags manually — the skill ensures all release steps are completed correctly.
