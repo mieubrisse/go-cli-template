@@ -24,7 +24,7 @@ Thumbs.db
 .env
 .env.*
 
-# Beads / Dolt runtime files (created by bd init)
+# Left in a checkout by Beads, the retired tracker
 .beads/
 .dolt/
 *.db
